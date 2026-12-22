@@ -4,6 +4,7 @@
   <strong>An interactive handwritten digit recognition application powered by the K-Nearest Neighbors algorithm and the MNIST dataset.</strong>
 </p>
 
+
 <p align="center">
   <img src="https://img.shields.io/badge/React-19-61DAFB?logo=react&logoColor=white" />
   <img src="https://img.shields.io/badge/JavaScript-ES6+-F7DF1E?logo=javascript&logoColor=black" />
